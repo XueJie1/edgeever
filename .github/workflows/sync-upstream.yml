@@ -39,7 +39,6 @@ jobs:
         with:
           ref: main
           fetch-depth: 0
-          token: ${{ secrets.SYNC_TOKEN }}
 
       - name: Configure committer
         run: |
